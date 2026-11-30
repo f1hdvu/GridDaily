@@ -10,16 +10,27 @@ const OUT = process.env.DB_OUT || fileURLToPath(new URL('../data/f1.json', impor
 const PAUSE_MS = Number(process.env.JOLPICA_PAUSE_MS ?? 300);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-async function get(path, offset = 0, tries = 6) {
+async function get(path, offset = 0, tries = 10) {
   const url = `${BASE}/${path}${path.includes('?') ? '&' : '?'}limit=100&offset=${offset}`;
+  let last = '';
   for (let i = 0; i < tries; i++) {
     await sleep(PAUSE_MS);
-    const res = await fetch(url, { headers: { 'User-Agent': 'grid-daily-db-builder' } });
-    if (res.ok) return (await res.json()).MRData;
-    if (res.status === 429 || res.status >= 500) { await sleep(2000 * 2 ** i); continue; }
-    throw new Error(`${res.status} for ${url}`);
+    let wait = Math.min(60000, 2000 * 2 ** i);
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': 'grid-daily-db-builder' }, signal: AbortSignal.timeout(30000) });
+      if (res.ok) return (await res.json()).MRData;
+      last = `HTTP ${res.status}`;
+      if (!(res.status === 429 || res.status >= 500)) { const e = new Error(`${res.status} for ${url}`); e.fatal = true; throw e; }
+      const ra = Number(res.headers.get('retry-after'));
+      if (ra > 0) wait = Math.min(120000, ra * 1000);
+    } catch (e) {
+      if (e.fatal) throw e;
+      last = e.message || String(e);   // network error, timeout, bad JSON: retry like a 429
+    }
+    console.log(`  retry ${i + 1}/${tries} (${last}) in ${Math.round(wait / 1000)}s: ${url}`);
+    await sleep(wait);
   }
-  throw new Error(`Gave up on ${url}`);
+  throw new Error(`Gave up on ${url} after ${tries} tries (${last})`);
 }
 
 // Walks every page of an endpoint and calls onPage(MRData) for each.
