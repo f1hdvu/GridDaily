@@ -1,0 +1,655 @@
+{
+ "version": 1,
+ "date": "sample",
+ "edition": 1,
+ "theme": "Sample edition",
+ "generatedBy": "sample",
+ "dataAsOf": {
+  "season": 2025,
+  "round": 24,
+  "source": "sample data (hand-written)"
+ },
+ "driver": {
+  "answer": {
+   "name": "Sebastian Vettel",
+   "aliases": [
+    "Vettel",
+    "Seb"
+   ]
+  },
+  "clues": [
+   "I have won multiple Formula 1 World Championships.",
+   "I have driven for Ferrari.",
+   "I am from Germany.",
+   "I won four consecutive Drivers’ Championships.",
+   "My first name is Sebastian."
+  ]
+ },
+ "longshots": [
+  {
+   "id": "sample0",
+   "q": "Name a driver who has won a Formula 1 World Championship.",
+   "answers": [
+    {
+     "name": "Lewis Hamilton",
+     "aliases": [
+      "Hamilton"
+     ],
+     "rarity": 35
+    },
+    {
+     "name": "Max Verstappen",
+     "aliases": [
+      "Verstappen"
+     ],
+     "rarity": 27
+    },
+    {
+     "name": "Michael Schumacher",
+     "aliases": [
+      "Schumacher"
+     ],
+     "rarity": 18
+    },
+    {
+     "name": "Sebastian Vettel",
+     "aliases": [
+      "Vettel"
+     ],
+     "rarity": 12
+    },
+    {
+     "name": "Fernando Alonso",
+     "aliases": [
+      "Alonso"
+     ],
+     "rarity": 9
+    },
+    {
+     "name": "Ayrton Senna",
+     "aliases": [
+      "Senna"
+     ],
+     "rarity": 7
+    },
+    {
+     "name": "Niki Lauda",
+     "aliases": [
+      "Lauda"
+     ],
+     "rarity": 5
+    },
+    {
+     "name": "Mika Hakkinen",
+     "aliases": [
+      "Hakkinen"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Jackie Stewart",
+     "aliases": [
+      "Stewart"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "Kimi Raikkonen",
+     "aliases": [
+      "Raikkonen"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "Emerson Fittipaldi",
+     "aliases": [
+      "Fittipaldi"
+     ],
+     "rarity": 2
+    },
+    {
+     "name": "Nigel Mansell",
+     "aliases": [
+      "Mansell"
+     ],
+     "rarity": 2
+    },
+    {
+     "name": "Jenson Button",
+     "aliases": [
+      "Button"
+     ],
+     "rarity": 2
+    },
+    {
+     "name": "Alain Prost",
+     "aliases": [
+      "Prost"
+     ],
+     "rarity": 1
+    }
+   ]
+  },
+  {
+   "id": "sample1",
+   "q": "Name a team that has won a Formula 1 Constructors’ Championship.",
+   "answers": [
+    {
+     "name": "Ferrari",
+     "aliases": [],
+     "rarity": 35
+    },
+    {
+     "name": "Mercedes",
+     "aliases": [],
+     "rarity": 25
+    },
+    {
+     "name": "McLaren",
+     "aliases": [],
+     "rarity": 18
+    },
+    {
+     "name": "Red Bull Racing",
+     "aliases": [
+      "Red Bull"
+     ],
+     "rarity": 15
+    },
+    {
+     "name": "Williams",
+     "aliases": [],
+     "rarity": 9
+    },
+    {
+     "name": "Lotus",
+     "aliases": [],
+     "rarity": 7
+    },
+    {
+     "name": "Renault",
+     "aliases": [],
+     "rarity": 4
+    },
+    {
+     "name": "Cooper",
+     "aliases": [],
+     "rarity": 3
+    },
+    {
+     "name": "Brabham",
+     "aliases": [],
+     "rarity": 2
+    },
+    {
+     "name": "Brawn GP",
+     "aliases": [],
+     "rarity": 1
+    }
+   ]
+  },
+  {
+   "id": "sample2",
+   "q": "Name a circuit that has hosted a Formula 1 Grand Prix.",
+   "answers": [
+    {
+     "name": "Monza",
+     "aliases": [],
+     "rarity": 30
+    },
+    {
+     "name": "Silverstone",
+     "aliases": [],
+     "rarity": 25
+    },
+    {
+     "name": "Monaco",
+     "aliases": [],
+     "rarity": 22
+    },
+    {
+     "name": "Spa-Francorchamps",
+     "aliases": [],
+     "rarity": 18
+    },
+    {
+     "name": "Suzuka",
+     "aliases": [],
+     "rarity": 15
+    },
+    {
+     "name": "Interlagos",
+     "aliases": [],
+     "rarity": 12
+    },
+    {
+     "name": "Zandvoort",
+     "aliases": [],
+     "rarity": 9
+    },
+    {
+     "name": "Imola",
+     "aliases": [],
+     "rarity": 7
+    },
+    {
+     "name": "Hungaroring",
+     "aliases": [],
+     "rarity": 6
+    },
+    {
+     "name": "Kyalami",
+     "aliases": [],
+     "rarity": 4
+    },
+    {
+     "name": "Estoril",
+     "aliases": [],
+     "rarity": 3
+    },
+    {
+     "name": "Istanbul Park",
+     "aliases": [],
+     "rarity": 2
+    }
+   ]
+  },
+  {
+   "id": "sample3",
+   "q": "Name a driver who has raced for Ferrari in Formula 1.",
+   "answers": [
+    {
+     "name": "Michael Schumacher",
+     "aliases": [
+      "Schumacher"
+     ],
+     "rarity": 30
+    },
+    {
+     "name": "Charles Leclerc",
+     "aliases": [
+      "Leclerc"
+     ],
+     "rarity": 25
+    },
+    {
+     "name": "Sebastian Vettel",
+     "aliases": [
+      "Vettel"
+     ],
+     "rarity": 22
+    },
+    {
+     "name": "Fernando Alonso",
+     "aliases": [
+      "Alonso"
+     ],
+     "rarity": 18
+    },
+    {
+     "name": "Kimi Raikkonen",
+     "aliases": [
+      "Raikkonen"
+     ],
+     "rarity": 15
+    },
+    {
+     "name": "Felipe Massa",
+     "aliases": [
+      "Massa"
+     ],
+     "rarity": 12
+    },
+    {
+     "name": "Rubens Barrichello",
+     "aliases": [
+      "Barrichello"
+     ],
+     "rarity": 9
+    },
+    {
+     "name": "Niki Lauda",
+     "aliases": [
+      "Lauda"
+     ],
+     "rarity": 7
+    },
+    {
+     "name": "Gerhard Berger",
+     "aliases": [
+      "Berger"
+     ],
+     "rarity": 5
+    },
+    {
+     "name": "Jean Alesi",
+     "aliases": [
+      "Alesi"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Eddie Irvine",
+     "aliases": [
+      "Irvine"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "Carlos Sainz",
+     "aliases": [
+      "Sainz"
+     ],
+     "rarity": 2
+    },
+    {
+     "name": "Alain Prost",
+     "aliases": [
+      "Prost"
+     ],
+     "rarity": 1
+    }
+   ]
+  },
+  {
+   "id": "sample4",
+   "q": "Name a country that has hosted a Formula 1 Grand Prix.",
+   "answers": [
+    {
+     "name": "Italy",
+     "aliases": [],
+     "rarity": 30
+    },
+    {
+     "name": "United Kingdom",
+     "aliases": [
+      "UK",
+      "Great Britain"
+     ],
+     "rarity": 25
+    },
+    {
+     "name": "United States",
+     "aliases": [],
+     "rarity": 22
+    },
+    {
+     "name": "Germany",
+     "aliases": [],
+     "rarity": 18
+    },
+    {
+     "name": "Spain",
+     "aliases": [],
+     "rarity": 15
+    },
+    {
+     "name": "France",
+     "aliases": [],
+     "rarity": 12
+    },
+    {
+     "name": "Belgium",
+     "aliases": [],
+     "rarity": 10
+    },
+    {
+     "name": "Japan",
+     "aliases": [],
+     "rarity": 8
+    },
+    {
+     "name": "Brazil",
+     "aliases": [],
+     "rarity": 7
+    },
+    {
+     "name": "Australia",
+     "aliases": [],
+     "rarity": 5
+    },
+    {
+     "name": "Canada",
+     "aliases": [],
+     "rarity": 4
+    },
+    {
+     "name": "Netherlands",
+     "aliases": [],
+     "rarity": 3
+    }
+   ]
+  },
+  {
+   "id": "sample5",
+   "q": "Name a driver who has stood on an F1 Grand Prix podium.",
+   "answers": [
+    {
+     "name": "Lewis Hamilton",
+     "aliases": [
+      "Hamilton"
+     ],
+     "rarity": 30
+    },
+    {
+     "name": "Max Verstappen",
+     "aliases": [
+      "Verstappen"
+     ],
+     "rarity": 25
+    },
+    {
+     "name": "Fernando Alonso",
+     "aliases": [
+      "Alonso"
+     ],
+     "rarity": 20
+    },
+    {
+     "name": "Sebastian Vettel",
+     "aliases": [
+      "Vettel"
+     ],
+     "rarity": 18
+    },
+    {
+     "name": "Valtteri Bottas",
+     "aliases": [
+      "Bottas"
+     ],
+     "rarity": 14
+    },
+    {
+     "name": "Daniel Ricciardo",
+     "aliases": [
+      "Ricciardo"
+     ],
+     "rarity": 12
+    },
+    {
+     "name": "Sergio Perez",
+     "aliases": [
+      "Perez"
+     ],
+     "rarity": 10
+    },
+    {
+     "name": "Kimi Raikkonen",
+     "aliases": [
+      "Raikkonen"
+     ],
+     "rarity": 8
+    },
+    {
+     "name": "Lando Norris",
+     "aliases": [
+      "Norris"
+     ],
+     "rarity": 7
+    },
+    {
+     "name": "Charles Leclerc",
+     "aliases": [
+      "Leclerc"
+     ],
+     "rarity": 6
+    },
+    {
+     "name": "Carlos Sainz",
+     "aliases": [
+      "Sainz"
+     ],
+     "rarity": 5
+    },
+    {
+     "name": "Pierre Gasly",
+     "aliases": [
+      "Gasly"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "George Russell",
+     "aliases": [
+      "Russell"
+     ],
+     "rarity": 3
+    }
+   ]
+  }
+ ],
+ "nameten": {
+  "id": "sample-ten",
+  "q": "Name a driver who has won at least one Formula 1 Grand Prix.",
+  "need": 10,
+  "answers": [
+   {
+    "name": "Lewis Hamilton",
+    "aliases": [
+     "Hamilton"
+    ]
+   },
+   {
+    "name": "Max Verstappen",
+    "aliases": [
+     "Verstappen"
+    ]
+   },
+   {
+    "name": "Michael Schumacher",
+    "aliases": [
+     "Schumacher"
+    ]
+   },
+   {
+    "name": "Sebastian Vettel",
+    "aliases": [
+     "Vettel"
+    ]
+   },
+   {
+    "name": "Alain Prost",
+    "aliases": [
+     "Prost"
+    ]
+   },
+   {
+    "name": "Ayrton Senna",
+    "aliases": [
+     "Senna"
+    ]
+   },
+   {
+    "name": "Fernando Alonso",
+    "aliases": [
+     "Alonso"
+    ]
+   },
+   {
+    "name": "Nigel Mansell",
+    "aliases": [
+     "Mansell"
+    ]
+   },
+   {
+    "name": "Jackie Stewart",
+    "aliases": [
+     "Stewart"
+    ]
+   },
+   {
+    "name": "Niki Lauda",
+    "aliases": [
+     "Lauda"
+    ]
+   },
+   {
+    "name": "Kimi Raikkonen",
+    "aliases": [
+     "Raikkonen"
+    ]
+   },
+   {
+    "name": "Jenson Button",
+    "aliases": [
+     "Button"
+    ]
+   },
+   {
+    "name": "Mika Hakkinen",
+    "aliases": [
+     "Hakkinen"
+    ]
+   },
+   {
+    "name": "Nelson Piquet",
+    "aliases": [
+     "Piquet"
+    ]
+   },
+   {
+    "name": "Emerson Fittipaldi",
+    "aliases": [
+     "Fittipaldi"
+    ]
+   }
+  ]
+ },
+ "higher": [
+  {
+   "q": "Who has more career Grand Prix wins?",
+   "a": "Lewis Hamilton",
+   "b": "Fernando Alonso",
+   "winner": "a",
+   "detail": "Hamilton has more Grand Prix victories."
+  },
+  {
+   "q": "Who has more Drivers’ World Championships?",
+   "a": "Ayrton Senna",
+   "b": "Michael Schumacher",
+   "winner": "b",
+   "detail": "Schumacher won seven titles; Senna won three."
+  },
+  {
+   "q": "Who has more career pole positions?",
+   "a": "Sebastian Vettel",
+   "b": "Lewis Hamilton",
+   "winner": "b",
+   "detail": "Hamilton has more career pole positions."
+  },
+  {
+   "q": "Which team has more Constructors’ Championships?",
+   "a": "Ferrari",
+   "b": "McLaren",
+   "winner": "a",
+   "detail": "Ferrari has won more Constructors’ titles."
+  },
+  {
+   "q": "Who has more Grand Prix wins?",
+   "a": "Kimi Raikkonen",
+   "b": "Max Verstappen",
+   "winner": "b",
+   "detail": "Verstappen has more Grand Prix victories."
+  }
+ ]
+}
