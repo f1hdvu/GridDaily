@@ -63,7 +63,7 @@ function finalizeEntries(raw) {
   return raw.map(e => ({
     name: e.name,
     aliases: uniq([...e.strong, ...(e.weak || []).filter(w => counts[norm(w)] === 1)]).filter(a => norm(a) !== norm(e.name)),
-    rarity: Math.max(1, Math.round(35 * Math.pow(e.fame / maxFame, 0.6)))
+    rarity: Math.max(1, Math.min(95, Math.round(95 * Math.pow(e.fame / maxFame, 0.55))))
   }));
 }
 const driverEntry = d => ({ name: d.name, strong: [d.name], weak: [d.familyName], fame: fame(d) });
