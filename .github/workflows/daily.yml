@@ -1,0 +1,35 @@
+name: Daily puzzles
+
+on:
+  schedule:
+    - cron: '5 22 * * *'
+    - cron: '5 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-puzzles
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate today's puzzles
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: node scripts/generate-daily.mjs
+      - name: Commit
+        run: |
+          git config user.name "grid-daily-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add daily data/history.json
+          git diff --cached --quiet || (git commit -m "Daily puzzles $(date -u +%F)" && git pull --rebase && git push)
