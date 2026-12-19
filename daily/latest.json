@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-19",
- "edition": 19,
+ "date": "2026-12-20",
+ "edition": 20,
  "theme": "Lights out",
  "generatedBy": "fallback",
  "dataAsOf": {
@@ -11,141 +11,63 @@
  },
  "driver": {
   "answer": {
-   "name": "Stirling Moss",
-   "aliases": [
-    "Moss"
-   ]
+   "name": "Jackie Stewart",
+   "aliases": []
   },
   "clues": [
-   "I was born in the 1920s.",
-   "I made my Formula 1 debut in 1951 and raced until 1961.",
-   "I won 16 Grand Prix and stood on the podium 24 times.",
-   "I drove for HWM, ERA, Connaught and more.",
-   "I am a British driver."
+   "I was born in the 1930s.",
+   "I made my Formula 1 debut in 1965 and raced until 1973.",
+   "I won 27 Grand Prix and stood on the podium 43 times.",
+   "I drove for BRM, Matra-Ford, March and more.",
+   "I am a British driver and I won 3 World Championships."
   ]
  },
  "longshots": [
   {
-   "id": "natteam_british_williams",
-   "q": "Name a British driver who has raced for Williams in Formula 1.",
+   "id": "natteam_british_mclaren",
+   "q": "Name a British driver who has raced for McLaren in Formula 1.",
    "answers": [
     {
-     "name": "Jack Aitken",
+     "name": "Mark Blundell",
      "aliases": [
-      "Aitken"
+      "Blundell"
      ],
-     "rarity": 6
-    },
-    {
-     "name": "Ian Ashley",
-     "aliases": [
-      "Ashley"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Tony Brise",
-     "aliases": [
-      "Brise"
-     ],
-     "rarity": 1
+     "rarity": 3
     },
     {
      "name": "Martin Brundle",
      "aliases": [
       "Brundle"
      ],
-     "rarity": 16
+     "rarity": 5
     },
     {
      "name": "Jenson Button",
      "aliases": [
       "Button"
      ],
-     "rarity": 92
+     "rarity": 28
     },
     {
      "name": "David Coulthard",
      "aliases": [
       "Coulthard"
      ],
-     "rarity": 54
+     "rarity": 17
     },
     {
-     "name": "Damon Hill",
+     "name": "Peter Gethin",
      "aliases": [
-      "Hill"
+      "Gethin"
      ],
-     "rarity": 37
+     "rarity": 1
     },
     {
-     "name": "Rupert Keegan",
+     "name": "Mike Hailwood",
      "aliases": [
-      "Keegan"
+      "Hailwood"
      ],
-     "rarity": 3
-    },
-    {
-     "name": "Damien Magee",
-     "aliases": [
-      "Magee"
-     ],
-     "rarity": 0
-    },
-    {
-     "name": "Nigel Mansell",
-     "aliases": [
-      "Mansell"
-     ],
-     "rarity": 36
-    },
-    {
-     "name": "Jonathan Palmer",
-     "aliases": [
-      "Palmer"
-     ],
-     "rarity": 7
-    },
-    {
-     "name": "George Russell",
-     "aliases": [
-      "Russell"
-     ],
-     "rarity": 95
-    },
-    {
-     "name": "Paul di Resta",
-     "aliases": [
-      "di Resta"
-     ],
-     "rarity": 21
-    }
-   ]
-  },
-  {
-   "id": "winraced_mercedes",
-   "q": "Name a driver who has won a Formula 1 Grand Prix and raced for Mercedes.",
-   "answers": [
-    {
-     "name": "Andrea Kimi Antonelli",
-     "aliases": [
-      "Antonelli"
-     ],
-     "rarity": 28
-    },
-    {
-     "name": "Valtteri Bottas",
-     "aliases": [
-      "Bottas"
-     ],
-     "rarity": 39
-    },
-    {
-     "name": "Juan Fangio",
-     "aliases": [
-      "Fangio"
-     ],
-     "rarity": 4
+     "rarity": 1
     },
     {
      "name": "Lewis Hamilton",
@@ -155,111 +77,169 @@
      "rarity": 95
     },
     {
-     "name": "Stirling Moss",
+     "name": "David Hobbs",
      "aliases": [
-      "Moss"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Nico Rosberg",
-     "aliases": [
-      "Rosberg"
-     ],
-     "rarity": 28
-    },
-    {
-     "name": "George Russell",
-     "aliases": [
-      "Russell"
-     ],
-     "rarity": 29
-    },
-    {
-     "name": "Michael Schumacher",
-     "aliases": [
-      "Schumacher"
-     ],
-     "rarity": 46
-    },
-    {
-     "name": "Piero Taruffi",
-     "aliases": [
-      "Taruffi"
+      "Hobbs"
      ],
      "rarity": 0
-    }
-   ]
-  },
-  {
-   "id": "circuit_spa",
-   "q": "Name a driver who has won a Formula 1 Grand Prix at Circuit de Spa-Francorchamps.",
-   "answers": [
+    },
     {
-     "name": "Juan Fangio",
+     "name": "James Hunt",
      "aliases": [
-      "Fangio"
+      "Hunt"
      ],
      "rarity": 4
     },
     {
-     "name": "Nino Farina",
+     "name": "Nigel Mansell",
      "aliases": [
-      "Farina"
+      "Mansell"
      ],
-     "rarity": 2
+     "rarity": 11
     },
     {
-     "name": "Alberto Ascari",
+     "name": "Lando Norris",
      "aliases": [
-      "Ascari"
+      "Norris"
      ],
-     "rarity": 3
+     "rarity": 39
     },
     {
-     "name": "Peter Collins",
+     "name": "Jackie Oliver",
      "aliases": [
-      "Collins"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Tony Brooks",
-     "aliases": [
-      "Brooks"
+      "Oliver"
      ],
      "rarity": 1
     },
     {
-     "name": "Jack Brabham",
+     "name": "Brian Redman",
      "aliases": [
-      "Brabham"
+      "Redman"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "John Watson",
+     "aliases": [
+      "Watson"
+     ],
+     "rarity": 4
+    }
+   ]
+  },
+  {
+   "id": "winraced_mclaren",
+   "q": "Name a driver who has won a Formula 1 Grand Prix and raced for McLaren.",
+   "answers": [
+    {
+     "name": "Fernando Alonso",
+     "aliases": [
+      "Alonso"
+     ],
+     "rarity": 61
+    },
+    {
+     "name": "Gerhard Berger",
+     "aliases": [
+      "Berger"
+     ],
+     "rarity": 9
+    },
+    {
+     "name": "Jo Bonnier",
+     "aliases": [
+      "Bonnier"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "Jenson Button",
+     "aliases": [
+      "Button"
+     ],
+     "rarity": 28
+    },
+    {
+     "name": "David Coulthard",
+     "aliases": [
+      "Coulthard"
+     ],
+     "rarity": 17
+    },
+    {
+     "name": "Emerson Fittipaldi",
+     "aliases": [
+      "Fittipaldi"
+     ],
+     "rarity": 5
+    },
+    {
+     "name": "Peter Gethin",
+     "aliases": [
+      "Gethin"
+     ],
+     "rarity": 0
+    },
+    {
+     "name": "Lewis Hamilton",
+     "aliases": [
+      "Hamilton"
+     ],
+     "rarity": 95
+    },
+    {
+     "name": "Denny Hulme",
+     "aliases": [
+      "Hulme"
      ],
      "rarity": 3
     },
     {
-     "name": "Phil Hill",
-     "aliases": [],
-     "rarity": 2
+     "name": "James Hunt",
+     "aliases": [
+      "Hunt"
+     ],
+     "rarity": 4
     },
     {
-     "name": "Jim Clark",
+     "name": "Mika Häkkinen",
      "aliases": [
-      "Clark"
+      "Häkkinen"
+     ],
+     "rarity": 14
+    },
+    {
+     "name": "Jacky Ickx",
+     "aliases": [
+      "Ickx"
      ],
      "rarity": 3
     },
     {
-     "name": "John Surtees",
+     "name": "Heikki Kovalainen",
      "aliases": [
-      "Surtees"
+      "Kovalainen"
      ],
-     "rarity": 2
+     "rarity": 9
     },
     {
-     "name": "Dan Gurney",
+     "name": "Niki Lauda",
      "aliases": [
-      "Gurney"
+      "Lauda"
+     ],
+     "rarity": 8
+    },
+    {
+     "name": "Nigel Mansell",
+     "aliases": [
+      "Mansell"
+     ],
+     "rarity": 11
+    },
+    {
+     "name": "Jochen Mass",
+     "aliases": [
+      "Mass"
      ],
      "rarity": 2
     },
@@ -271,121 +251,18 @@
      "rarity": 2
     },
     {
-     "name": "Pedro Rodríguez",
+     "name": "Lando Norris",
      "aliases": [
-      "Rodríguez"
+      "Norris"
      ],
-     "rarity": 0
+     "rarity": 39
     },
     {
-     "name": "Alain Prost",
+     "name": "Juan Pablo Montoya",
      "aliases": [
-      "Prost"
+      "Pablo Montoya"
      ],
-     "rarity": 15
-    },
-    {
-     "name": "Ayrton Senna",
-     "aliases": [
-      "Senna"
-     ],
-     "rarity": 13
-    },
-    {
-     "name": "Nigel Mansell",
-     "aliases": [
-      "Mansell"
-     ],
-     "rarity": 11
-    },
-    {
-     "name": "Michael Schumacher",
-     "aliases": [
-      "Schumacher"
-     ],
-     "rarity": 46
-    },
-    {
-     "name": "Damon Hill",
-     "aliases": [],
-     "rarity": 11
-    },
-    {
-     "name": "David Coulthard",
-     "aliases": [
-      "Coulthard"
-     ],
-     "rarity": 17
-    },
-    {
-     "name": "Mika Häkkinen",
-     "aliases": [
-      "Häkkinen"
-     ],
-     "rarity": 14
-    },
-    {
-     "name": "Kimi Räikkönen",
-     "aliases": [
-      "Räikkönen"
-     ],
-     "rarity": 42
-    },
-    {
-     "name": "Felipe Massa",
-     "aliases": [
-      "Massa"
-     ],
-     "rarity": 23
-    },
-    {
-     "name": "Lewis Hamilton",
-     "aliases": [
-      "Hamilton"
-     ],
-     "rarity": 95
-    },
-    {
-     "name": "Sebastian Vettel",
-     "aliases": [
-      "Vettel"
-     ],
-     "rarity": 58
-    },
-    {
-     "name": "Jenson Button",
-     "aliases": [
-      "Button"
-     ],
-     "rarity": 28
-    },
-    {
-     "name": "Daniel Ricciardo",
-     "aliases": [
-      "Ricciardo"
-     ],
-     "rarity": 29
-    },
-    {
-     "name": "Nico Rosberg",
-     "aliases": [
-      "Rosberg"
-     ],
-     "rarity": 28
-    },
-    {
-     "name": "Charles Leclerc",
-     "aliases": [
-      "Leclerc"
-     ],
-     "rarity": 34
-    },
-    {
-     "name": "Max Verstappen",
-     "aliases": [
-      "Verstappen"
-     ],
-     "rarity": 76
+     "rarity": 10
     },
     {
      "name": "Oscar Piastri",
@@ -395,22 +272,293 @@
      "rarity": 26
     },
     {
-     "name": "Andrea Kimi Antonelli",
+     "name": "Nelson Piquet",
      "aliases": [
-      "Antonelli"
+      "Piquet"
      ],
-     "rarity": 28
+     "rarity": 10
+    },
+    {
+     "name": "Alain Prost",
+     "aliases": [
+      "Prost"
+     ],
+     "rarity": 15
+    },
+    {
+     "name": "Sergio Pérez",
+     "aliases": [
+      "Pérez"
+     ],
+     "rarity": 34
+    },
+    {
+     "name": "Peter Revson",
+     "aliases": [
+      "Revson"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "Daniel Ricciardo",
+     "aliases": [
+      "Ricciardo"
+     ],
+     "rarity": 29
+    },
+    {
+     "name": "Keke Rosberg",
+     "aliases": [
+      "Rosberg"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Kimi Räikkönen",
+     "aliases": [
+      "Räikkönen"
+     ],
+     "rarity": 42
+    },
+    {
+     "name": "Carlos Sainz",
+     "aliases": [
+      "Sainz"
+     ],
+     "rarity": 30
+    },
+    {
+     "name": "Jody Scheckter",
+     "aliases": [
+      "Scheckter"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Ayrton Senna",
+     "aliases": [
+      "Senna"
+     ],
+     "rarity": 13
+    },
+    {
+     "name": "Patrick Tambay",
+     "aliases": [
+      "Tambay"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "Gilles Villeneuve",
+     "aliases": [
+      "Villeneuve"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "John Watson",
+     "aliases": [
+      "Watson"
+     ],
+     "rarity": 4
     }
    ]
   },
   {
-   "id": "constructors",
-   "q": "Name a team that has won a Formula 1 Constructors’ Championship.",
+   "id": "natpole_british",
+   "q": "Name a British driver who has started a Grand Prix from pole position.",
    "answers": [
+    {
+     "name": "Tony Brooks",
+     "aliases": [
+      "Brooks"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "Jenson Button",
+     "aliases": [
+      "Button"
+     ],
+     "rarity": 28
+    },
+    {
+     "name": "Jim Clark",
+     "aliases": [
+      "Clark"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "David Coulthard",
+     "aliases": [
+      "Coulthard"
+     ],
+     "rarity": 17
+    },
+    {
+     "name": "Lewis Hamilton",
+     "aliases": [
+      "Hamilton"
+     ],
+     "rarity": 95
+    },
+    {
+     "name": "Mike Hawthorn",
+     "aliases": [
+      "Hawthorn"
+     ],
+     "rarity": 2
+    },
+    {
+     "name": "Graham Hill",
+     "aliases": [],
+     "rarity": 4
+    },
+    {
+     "name": "Damon Hill",
+     "aliases": [],
+     "rarity": 11
+    },
+    {
+     "name": "James Hunt",
+     "aliases": [
+      "Hunt"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Stuart Lewis-Evans",
+     "aliases": [
+      "Lewis-Evans"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "Nigel Mansell",
+     "aliases": [
+      "Mansell"
+     ],
+     "rarity": 11
+    },
+    {
+     "name": "Stirling Moss",
+     "aliases": [
+      "Moss"
+     ],
+     "rarity": 2
+    },
+    {
+     "name": "Lando Norris",
+     "aliases": [
+      "Norris"
+     ],
+     "rarity": 39
+    },
+    {
+     "name": "Mike Parkes",
+     "aliases": [
+      "Parkes"
+     ],
+     "rarity": 0
+    },
+    {
+     "name": "Tom Pryce",
+     "aliases": [
+      "Pryce"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "George Russell",
+     "aliases": [
+      "Russell"
+     ],
+     "rarity": 29
+    },
+    {
+     "name": "Mike Spence",
+     "aliases": [
+      "Spence"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "Jackie Stewart",
+     "aliases": [
+      "Stewart"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "John Surtees",
+     "aliases": [
+      "Surtees"
+     ],
+     "rarity": 2
+    },
+    {
+     "name": "John Watson",
+     "aliases": [
+      "Watson"
+     ],
+     "rarity": 4
+    }
+   ]
+  },
+  {
+   "id": "team_winners",
+   "q": "Name a team that has won at least one Formula 1 Grand Prix.",
+   "answers": [
+    {
+     "name": "Alfa Romeo",
+     "aliases": [],
+     "rarity": 11
+    },
+    {
+     "name": "AlphaTauri",
+     "aliases": [
+      "Alpha Tauri",
+      "Scuderia AlphaTauri"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Alpine F1 Team",
+     "aliases": [
+      "Alpine F1",
+      "Alpine"
+     ],
+     "rarity": 4
+    },
     {
      "name": "Benetton",
      "aliases": [],
      "rarity": 8
+    },
+    {
+     "name": "BMW Sauber",
+     "aliases": [],
+     "rarity": 2
+    },
+    {
+     "name": "Brabham",
+     "aliases": [],
+     "rarity": 4
+    },
+    {
+     "name": "Brabham-Climax",
+     "aliases": [
+      "Brabham"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "Brabham-Ford",
+     "aliases": [
+      "Brabham"
+     ],
+     "rarity": 1
     },
     {
      "name": "Brabham-Repco",
@@ -430,6 +578,11 @@
      "rarity": 2
     },
     {
+     "name": "Cooper",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
      "name": "Cooper-Climax",
      "aliases": [
       "Cooper"
@@ -437,11 +590,67 @@
      "rarity": 2
     },
     {
+     "name": "Cooper-Maserati",
+     "aliases": [
+      "Cooper"
+     ],
+     "rarity": 1
+    },
+    {
+     "name": "Eagle-Weslake",
+     "aliases": [
+      "Eagle"
+     ],
+     "rarity": 0
+    },
+    {
+     "name": "Epperly",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
      "name": "Ferrari",
      "aliases": [
       "Scuderia Ferrari"
      ],
      "rarity": 95
+    },
+    {
+     "name": "Hesketh",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
+     "name": "Honda",
+     "aliases": [],
+     "rarity": 3
+    },
+    {
+     "name": "Jordan",
+     "aliases": [],
+     "rarity": 3
+    },
+    {
+     "name": "Kurtis Kraft",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
+     "name": "Kuzma",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
+     "name": "Ligier",
+     "aliases": [],
+     "rarity": 3
+    },
+    {
+     "name": "Lotus-BRM",
+     "aliases": [
+      "Lotus"
+     ],
+     "rarity": 1
     },
     {
      "name": "Lotus-Climax",
@@ -458,11 +667,28 @@
      "rarity": 2
     },
     {
+     "name": "Lotus F1",
+     "aliases": [
+      "Lotus"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "March",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
+     "name": "Maserati",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
      "name": "Matra-Ford",
      "aliases": [
       "Matra"
      ],
-     "rarity": 0
+     "rarity": 1
     },
     {
      "name": "McLaren",
@@ -472,6 +698,13 @@
      "rarity": 80
     },
     {
+     "name": "McLaren-Ford",
+     "aliases": [
+      "McLaren"
+     ],
+     "rarity": 1
+    },
+    {
      "name": "Mercedes",
      "aliases": [
       "Mercedes-AMG",
@@ -479,6 +712,23 @@
       "Mercedes AMG"
      ],
      "rarity": 70
+    },
+    {
+     "name": "Penske",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
+     "name": "Porsche",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
+     "name": "Racing Point",
+     "aliases": [
+      "Point"
+     ],
+     "rarity": 3
     },
     {
      "name": "Red Bull",
@@ -494,11 +744,28 @@
      "rarity": 24
     },
     {
+     "name": "Shadow",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
+     "name": "Stewart",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
      "name": "Team Lotus",
      "aliases": [
       "Lotus"
      ],
      "rarity": 9
+    },
+    {
+     "name": "Toro Rosso",
+     "aliases": [
+      "Scuderia Toro Rosso"
+     ],
+     "rarity": 3
     },
     {
      "name": "Tyrrell",
@@ -511,1016 +778,417 @@
      "rarity": 1
     },
     {
+     "name": "Watson",
+     "aliases": [],
+     "rarity": 1
+    },
+    {
      "name": "Williams",
      "aliases": [],
      "rarity": 65
+    },
+    {
+     "name": "Wolf",
+     "aliases": [],
+     "rarity": 1
     }
    ]
   },
   {
-   "id": "circuits",
-   "q": "Name a circuit that has hosted a Formula 1 Grand Prix.",
+   "id": "both_ferrari_williams",
+   "q": "Name a driver who has raced for both Ferrari and Williams in Formula 1.",
    "answers": [
     {
-     "name": "Adelaide Street Circuit",
+     "name": "Mario Andretti",
      "aliases": [
-      "Adelaide",
-      "adelaide"
+      "Andretti"
      ],
-     "rarity": 8
+     "rarity": 14
     },
     {
-     "name": "Ain Diab",
+     "name": "Rubens Barrichello",
      "aliases": [
-      "Casablanca",
-      "ain",
-      "diab",
-      "casablanca"
+      "Barrichello"
      ],
-     "rarity": 0
+     "rarity": 66
     },
     {
-     "name": "Aintree",
+     "name": "Nigel Mansell",
      "aliases": [
-      "Liverpool",
-      "liverpool"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Albert Park Grand Prix Circuit",
-     "aliases": [
-      "Melbourne",
-      "albert",
-      "melbourne"
-     ],
-     "rarity": 56
-    },
-    {
-     "name": "Circuit of the Americas",
-     "aliases": [
-      "Austin",
-      "americas",
-      "austin"
-     ],
-     "rarity": 37
-    },
-    {
-     "name": "Scandinavian Raceway",
-     "aliases": [
-      "Anderstorp",
-      "scandinavian",
-      "anderstorp"
-     ],
-     "rarity": 3
-    },
-    {
-     "name": "AVUS",
-     "aliases": [
-      "Berlin",
-      "berlin"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Bahrain International Circuit",
-     "aliases": [
-      "Sakhir",
-      "bahrain",
-      "sakhir"
-     ],
-     "rarity": 46
-    },
-    {
-     "name": "Baku City Circuit",
-     "aliases": [
-      "Baku",
-      "baku"
-     ],
-     "rarity": 31
-    },
-    {
-     "name": "Circuito da Boavista",
-     "aliases": [
-      "Oporto",
-      "boavista",
-      "oporto"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Brands Hatch",
-     "aliases": [
-      "Kent",
-      "brands",
-      "hatch",
-      "kent"
-     ],
-     "rarity": 6
-    },
-    {
-     "name": "Circuit Bremgarten",
-     "aliases": [
-      "Bern",
-      "bremgarten",
-      "bern"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Buddh International Circuit",
-     "aliases": [
-      "Uttar Pradesh",
-      "buddh",
-      "uttar",
-      "pradesh"
-     ],
-     "rarity": 9
-    },
-    {
-     "name": "Circuit de Barcelona-Catalunya",
-     "aliases": [
-      "Barcelona",
-      "barcelona catalunya",
-      "catalunya"
-     ],
-     "rarity": 63
-    },
-    {
-     "name": "Charade Circuit",
-     "aliases": [
-      "Clermont-Ferrand",
-      "charade",
-      "clermont",
-      "ferrand"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Fair Park",
-     "aliases": [
-      "Dallas",
-      "fair",
-      "dallas"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Detroit Street Circuit",
-     "aliases": [
-      "Detroit",
-      "detroit"
-     ],
-     "rarity": 4
-    },
-    {
-     "name": "Dijon-Prenois",
-     "aliases": [
-      "Dijon",
-      "dijon",
-      "prenois"
-     ],
-     "rarity": 3
-    },
-    {
-     "name": "Donington Park",
-     "aliases": [
-      "Castle Donington",
-      "donington",
-      "castle"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Rouen-Les-Essarts",
-     "aliases": [
-      "Rouen",
-      "rouen",
-      "les",
-      "essarts"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Autódromo do Estoril",
-     "aliases": [
-      "Estoril",
-      "estoril"
-     ],
-     "rarity": 9
-    },
-    {
-     "name": "Fuji Speedway",
-     "aliases": [
-      "Oyama",
-      "fuji",
-      "oyama"
-     ],
-     "rarity": 8
-    },
-    {
-     "name": "Autódromo Juan y Oscar Gálvez",
-     "aliases": [
-      "Buenos Aires",
-      "juan oscar galvez",
-      "juan",
-      "oscar",
-      "galvez",
-      "buenos",
-      "aires"
-     ],
-     "rarity": 13
-    },
-    {
-     "name": "Prince George Circuit",
-     "aliases": [
-      "Eastern Cape Province",
-      "prince george",
-      "prince",
-      "george",
-      "eastern",
-      "cape",
-      "province"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Hockenheimring",
-     "aliases": [
-      "Hockenheim",
-      "hockenheim"
-     ],
-     "rarity": 46
-    },
-    {
-     "name": "Hungaroring",
-     "aliases": [
-      "Budapest",
-      "budapest"
-     ],
-     "rarity": 68
-    },
-    {
-     "name": "Autodromo Enzo e Dino Ferrari",
-     "aliases": [
-      "Imola",
-      "enzo dino ferrari",
-      "enzo",
-      "dino",
-      "ferrari",
-      "imola"
-     ],
-     "rarity": 56
-    },
-    {
-     "name": "Indianapolis Motor Speedway",
-     "aliases": [
-      "Indianapolis",
-      "indianapolis"
-     ],
-     "rarity": 19
-    },
-    {
-     "name": "Autódromo José Carlos Pace",
-     "aliases": [
-      "São Paulo",
-      "jose carlos pace",
-      "jose",
-      "carlos",
-      "pace",
-      "sao",
-      "paulo"
-     ],
-     "rarity": 69
-    },
-    {
-     "name": "Istanbul Park",
-     "aliases": [
-      "Istanbul",
-      "istanbul"
-     ],
-     "rarity": 23
-    },
-    {
-     "name": "Autódromo Internacional Nelson Piquet",
-     "aliases": [
-      "Rio de Janeiro",
-      "internacional nelson piquet",
-      "nelson",
-      "piquet",
-      "rio",
-      "janeiro"
-     ],
-     "rarity": 6
-    },
-    {
-     "name": "Jarama",
-     "aliases": [
-      "Madrid"
-     ],
-     "rarity": 4
-    },
-    {
-     "name": "Jeddah Corniche Circuit",
-     "aliases": [
-      "Jeddah",
-      "jeddah corniche",
-      "jeddah",
-      "corniche"
-     ],
-     "rarity": 20
-    },
-    {
-     "name": "Circuito de Jerez",
-     "aliases": [
-      "Jerez de la Frontera",
-      "jerez",
-      "frontera"
-     ],
-     "rarity": 7
-    },
-    {
-     "name": "Kyalami",
-     "aliases": [
-      "Midrand",
-      "midrand"
-     ],
-     "rarity": 10
-    },
-    {
-     "name": "Las Vegas Street Circuit",
-     "aliases": [
-      "Nevada",
-      "las vegas",
-      "nevada"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Le Mans",
-     "aliases": [
-      "mans"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Long Beach",
-     "aliases": [
-      "California",
-      "long",
-      "beach"
-     ],
-     "rarity": 4
-    },
-    {
-     "name": "Lusail International Circuit",
-     "aliases": [
-      "Lusail",
-      "lusail"
-     ],
-     "rarity": 21
-    },
-    {
-     "name": "Madring",
-     "aliases": [
-      "Madrid"
-     ],
-     "rarity": 9
-    },
-    {
-     "name": "Circuit de Nevers Magny-Cours",
-     "aliases": [
-      "Magny Cours",
-      "nevers magny cours",
-      "nevers",
-      "magny",
-      "cours"
-     ],
-     "rarity": 19
-    },
-    {
-     "name": "Marina Bay Street Circuit",
-     "aliases": [
-      "Marina Bay",
-      "marina bay",
-      "bay"
-     ],
-     "rarity": 42
-    },
-    {
-     "name": "Miami International Autodrome",
-     "aliases": [
-      "Miami",
-      "miami autodrome",
-      "miami",
-      "autodrome"
-     ],
-     "rarity": 21
-    },
-    {
-     "name": "Circuit de Monaco",
-     "aliases": [
-      "Monte Carlo",
-      "monaco",
-      "monte",
-      "carlo"
-     ],
-     "rarity": 92
-    },
-    {
-     "name": "Monsanto Park Circuit",
-     "aliases": [
-      "Lisbon",
-      "monsanto",
-      "lisbon"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Montjuïc",
-     "aliases": [
-      "Barcelona"
-     ],
-     "rarity": 2
-    },
-    {
-     "name": "Autodromo Nazionale di Monza",
-     "aliases": [
-      "Monza",
-      "monza"
-     ],
-     "rarity": 95
-    },
-    {
-     "name": "Mosport International Raceway",
-     "aliases": [
-      "Ontario",
-      "mosport",
-      "ontario"
-     ],
-     "rarity": 3
-    },
-    {
-     "name": "Autodromo Internazionale del Mugello",
-     "aliases": [
-      "Mugello",
-      "mugello"
-     ],
-     "rarity": 7
-    },
-    {
-     "name": "Nivelles-Baulers",
-     "aliases": [
-      "Brussels",
-      "nivelles",
-      "baulers",
-      "brussels"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Nürburgring",
-     "aliases": [
-      "Nürburg",
-      "nurburg"
-     ],
-     "rarity": 51
-    },
-    {
-     "name": "Okayama International Circuit",
-     "aliases": [
-      "Okayama",
-      "okayama"
-     ],
-     "rarity": 3
-    },
-    {
-     "name": "Circuit de Pedralbes",
-     "aliases": [
-      "Barcelona",
-      "pedralbes"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Pescara Circuit",
-     "aliases": [
-      "Pescara",
-      "pescara"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Phoenix street circuit",
-     "aliases": [
-      "Phoenix",
-      "phoenix"
-     ],
-     "rarity": 3
-    },
-    {
-     "name": "Autódromo Internacional do Algarve",
-     "aliases": [
-      "Portimão",
-      "internacional algarve",
-      "algarve",
-      "portimao"
-     ],
-     "rarity": 10
-    },
-    {
-     "name": "Red Bull Ring",
-     "aliases": [
-      "Spielberg",
-      "red bull",
-      "red",
-      "bull",
-      "spielberg"
-     ],
-     "rarity": 67
-    },
-    {
-     "name": "Reims-Gueux",
-     "aliases": [
-      "Reims",
-      "reims",
-      "gueux"
-     ],
-     "rarity": 3
-    },
-    {
-     "name": "Circuit Paul Ricard",
-     "aliases": [
-      "Le Castellet",
-      "paul ricard",
-      "paul",
-      "ricard",
-      "castellet"
+      "Mansell"
      ],
      "rarity": 36
     },
     {
-     "name": "Riverside International Raceway",
+     "name": "Felipe Massa",
      "aliases": [
-      "California",
-      "riverside"
+      "Massa"
      ],
-     "rarity": 1
+     "rarity": 75
     },
     {
-     "name": "Autódromo Hermanos Rodríguez",
+     "name": "Arturo Merzario",
      "aliases": [
-      "Mexico City",
-      "hermanos rodriguez",
-      "hermanos",
-      "rodriguez",
-      "mexico",
-      "city"
+      "Merzario"
      ],
-     "rarity": 53
+     "rarity": 0
     },
     {
-     "name": "Sebring International Raceway",
+     "name": "Alain Prost",
      "aliases": [
-      "Florida",
-      "sebring",
-      "florida"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Sepang International Circuit",
-     "aliases": [
-      "Kuala Lumpur",
-      "sepang",
-      "kuala",
-      "lumpur"
+      "Prost"
      ],
      "rarity": 46
     },
     {
-     "name": "Shanghai International Circuit",
+     "name": "Clay Regazzoni",
      "aliases": [
-      "Shanghai",
-      "shanghai"
+      "Regazzoni"
      ],
-     "rarity": 44
+     "rarity": 10
     },
     {
-     "name": "Silverstone Circuit",
+     "name": "Carlos Reutemann",
      "aliases": [
-      "Silverstone",
-      "silverstone"
+      "Reutemann"
      ],
-     "rarity": 84
+     "rarity": 14
     },
     {
-     "name": "Sochi Autodrom",
+     "name": "Carlos Sainz",
      "aliases": [
-      "Sochi",
-      "sochi"
+      "Sainz"
      ],
-     "rarity": 22
+     "rarity": 95
+    }
+   ]
+  },
+  {
+   "id": "season_p_8",
+   "q": "Name a driver who has finished on the podium at least 8 times in a single Formula 1 season.",
+   "answers": [
+    {
+     "name": "Michele Alboreto",
+     "aliases": [
+      "Alboreto"
+     ],
+     "rarity": 6
     },
     {
-     "name": "Circuit de Spa-Francorchamps",
+     "name": "Jean Alesi",
      "aliases": [
-      "Spa",
-      "spa francorchamps",
-      "spa",
-      "francorchamps"
+      "Alesi"
      ],
-     "rarity": 83
+     "rarity": 8
     },
     {
-     "name": "Suzuka Circuit",
+     "name": "Fernando Alonso",
      "aliases": [
-      "Suzuka",
-      "suzuka"
+      "Alonso"
      ],
-     "rarity": 63
+     "rarity": 61
     },
     {
-     "name": "Circuit Mont-Tremblant",
+     "name": "Andrea Kimi Antonelli",
      "aliases": [
-      "Quebec",
-      "mont tremblant",
-      "mont",
-      "tremblant",
-      "quebec"
+      "Antonelli"
      ],
-     "rarity": 1
+     "rarity": 28
     },
     {
-     "name": "Valencia Street Circuit",
+     "name": "Rubens Barrichello",
      "aliases": [
-      "Valencia",
-      "valencia"
+      "Barrichello"
+     ],
+     "rarity": 21
+    },
+    {
+     "name": "Valtteri Bottas",
+     "aliases": [
+      "Bottas"
+     ],
+     "rarity": 39
+    },
+    {
+     "name": "Jenson Button",
+     "aliases": [
+      "Button"
+     ],
+     "rarity": 28
+    },
+    {
+     "name": "Jim Clark",
+     "aliases": [
+      "Clark"
+     ],
+     "rarity": 3
+    },
+    {
+     "name": "David Coulthard",
+     "aliases": [
+      "Coulthard"
+     ],
+     "rarity": 17
+    },
+    {
+     "name": "Emerson Fittipaldi",
+     "aliases": [
+      "Fittipaldi"
+     ],
+     "rarity": 5
+    },
+    {
+     "name": "Lewis Hamilton",
+     "aliases": [
+      "Hamilton"
+     ],
+     "rarity": 95
+    },
+    {
+     "name": "Damon Hill",
+     "aliases": [
+      "Hill"
      ],
      "rarity": 11
     },
     {
-     "name": "Las Vegas Strip Street Circuit",
+     "name": "Denny Hulme",
      "aliases": [
-      "Las Vegas",
-      "las vegas strip",
-      "strip"
+      "Hulme"
      ],
-     "rarity": 19
-    },
-    {
-     "name": "Circuit Gilles Villeneuve",
-     "aliases": [
-      "Montreal",
-      "gilles villeneuve",
-      "gilles",
-      "villeneuve",
-      "montreal"
-     ],
-     "rarity": 71
-    },
-    {
-     "name": "Watkins Glen",
-     "aliases": [
-      "New York State",
-      "watkins",
-      "glen",
-      "new",
-      "york",
-      "state"
-     ],
-     "rarity": 6
-    },
-    {
-     "name": "Yas Marina Circuit",
-     "aliases": [
-      "Abu Dhabi",
-      "yas marina",
-      "yas",
-      "abu",
-      "dhabi"
-     ],
-     "rarity": 43
-    },
-    {
-     "name": "Korean International Circuit",
-     "aliases": [
-      "Yeongam County",
-      "korean",
-      "yeongam",
-      "county"
-     ],
-     "rarity": 10
-    },
-    {
-     "name": "Circuit Park Zandvoort",
-     "aliases": [
-      "Zandvoort",
-      "zandvoort"
-     ],
-     "rarity": 63
-    },
-    {
-     "name": "Zeltweg",
-     "aliases": [
-      "Styria",
-      "styria"
-     ],
-     "rarity": 1
-    },
-    {
-     "name": "Zolder",
-     "aliases": [
-      "Heusden-Zolder",
-      "heusden"
-     ],
-     "rarity": 5
-    }
-   ]
-  },
-  {
-   "id": "countries",
-   "q": "Name a country that has hosted a Formula 1 Grand Prix.",
-   "answers": [
-    {
-     "name": "Australia",
-     "aliases": [],
-     "rarity": 54
-    },
-    {
-     "name": "Morocco",
-     "aliases": [],
      "rarity": 0
     },
     {
-     "name": "United Kingdom",
+     "name": "James Hunt",
      "aliases": [
-      "UK",
-      "Great Britain",
-      "Britain",
-      "England"
+      "Hunt"
      ],
-     "rarity": 80
+     "rarity": 4
     },
     {
-     "name": "United States",
+     "name": "Mika Häkkinen",
      "aliases": [
-      "USA",
-      "US",
-      "America",
-      "United States of America"
+      "Häkkinen"
      ],
-     "rarity": 82
+     "rarity": 14
     },
     {
-     "name": "Sweden",
-     "aliases": [],
-     "rarity": 2
-    },
-    {
-     "name": "Germany",
-     "aliases": [],
-     "rarity": 60
-    },
-    {
-     "name": "Bahrain",
-     "aliases": [],
-     "rarity": 37
-    },
-    {
-     "name": "Azerbaijan",
-     "aliases": [],
-     "rarity": 25
-    },
-    {
-     "name": "Portugal",
-     "aliases": [],
-     "rarity": 28
-    },
-    {
-     "name": "Switzerland",
-     "aliases": [],
-     "rarity": 1
-    },
-    {
-     "name": "India",
-     "aliases": [],
-     "rarity": 7
-    },
-    {
-     "name": "Spain",
-     "aliases": [],
-     "rarity": 71
-    },
-    {
-     "name": "France",
-     "aliases": [],
-     "rarity": 58
-    },
-    {
-     "name": "Japan",
-     "aliases": [],
-     "rarity": 56
-    },
-    {
-     "name": "Argentina",
-     "aliases": [],
-     "rarity": 10
-    },
-    {
-     "name": "South Africa",
-     "aliases": [],
-     "rarity": 9
-    },
-    {
-     "name": "Hungary",
-     "aliases": [],
-     "rarity": 55
-    },
-    {
-     "name": "Italy",
-     "aliases": [],
-     "rarity": 95
-    },
-    {
-     "name": "Brazil",
-     "aliases": [],
-     "rarity": 64
-    },
-    {
-     "name": "Turkey",
-     "aliases": [],
-     "rarity": 19
-    },
-    {
-     "name": "Saudi Arabia",
-     "aliases": [],
-     "rarity": 17
-    },
-    {
-     "name": "Qatar",
-     "aliases": [],
-     "rarity": 17
-    },
-    {
-     "name": "Singapore",
-     "aliases": [],
-     "rarity": 34
-    },
-    {
-     "name": "Monaco",
-     "aliases": [],
-     "rarity": 75
-    },
-    {
-     "name": "Canada",
-     "aliases": [],
-     "rarity": 65
-    },
-    {
-     "name": "Belgium",
-     "aliases": [],
-     "rarity": 75
-    },
-    {
-     "name": "Austria",
-     "aliases": [],
-     "rarity": 55
-    },
-    {
-     "name": "Mexico",
-     "aliases": [],
-     "rarity": 43
-    },
-    {
-     "name": "Malaysia",
-     "aliases": [],
-     "rarity": 37
-    },
-    {
-     "name": "China",
-     "aliases": [],
-     "rarity": 36
-    },
-    {
-     "name": "Russia",
-     "aliases": [],
-     "rarity": 18
-    },
-    {
-     "name": "United Arab Emirates",
+     "name": "Eddie Irvine",
      "aliases": [
-      "UAE",
-      "Abu Dhabi"
-     ],
-     "rarity": 35
-    },
-    {
-     "name": "South Korea",
-     "aliases": [
-      "Korea"
+      "Irvine"
      ],
      "rarity": 8
     },
     {
-     "name": "Netherlands",
+     "name": "Alan Jones",
      "aliases": [
-      "Holland",
-      "The Netherlands"
+      "Jones"
      ],
-     "rarity": 51
+     "rarity": 5
+    },
+    {
+     "name": "Niki Lauda",
+     "aliases": [
+      "Lauda"
+     ],
+     "rarity": 8
+    },
+    {
+     "name": "Charles Leclerc",
+     "aliases": [
+      "Leclerc"
+     ],
+     "rarity": 34
+    },
+    {
+     "name": "Nigel Mansell",
+     "aliases": [
+      "Mansell"
+     ],
+     "rarity": 11
+    },
+    {
+     "name": "Felipe Massa",
+     "aliases": [
+      "Massa"
+     ],
+     "rarity": 23
+    },
+    {
+     "name": "Lando Norris",
+     "aliases": [
+      "Norris"
+     ],
+     "rarity": 39
+    },
+    {
+     "name": "Juan Pablo Montoya",
+     "aliases": [
+      "Pablo Montoya"
+     ],
+     "rarity": 10
+    },
+    {
+     "name": "Riccardo Patrese",
+     "aliases": [
+      "Patrese"
+     ],
+     "rarity": 7
+    },
+    {
+     "name": "Oscar Piastri",
+     "aliases": [
+      "Piastri"
+     ],
+     "rarity": 26
+    },
+    {
+     "name": "Nelson Piquet",
+     "aliases": [
+      "Piquet"
+     ],
+     "rarity": 10
+    },
+    {
+     "name": "Alain Prost",
+     "aliases": [
+      "Prost"
+     ],
+     "rarity": 15
+    },
+    {
+     "name": "Sergio Pérez",
+     "aliases": [
+      "Pérez"
+     ],
+     "rarity": 34
+    },
+    {
+     "name": "Carlos Reutemann",
+     "aliases": [
+      "Reutemann"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Daniel Ricciardo",
+     "aliases": [
+      "Ricciardo"
+     ],
+     "rarity": 29
+    },
+    {
+     "name": "Nico Rosberg",
+     "aliases": [
+      "Rosberg"
+     ],
+     "rarity": 28
+    },
+    {
+     "name": "George Russell",
+     "aliases": [
+      "Russell"
+     ],
+     "rarity": 29
+    },
+    {
+     "name": "Kimi Räikkönen",
+     "aliases": [
+      "Räikkönen"
+     ],
+     "rarity": 42
+    },
+    {
+     "name": "Carlos Sainz",
+     "aliases": [
+      "Sainz"
+     ],
+     "rarity": 30
+    },
+    {
+     "name": "Jody Scheckter",
+     "aliases": [
+      "Scheckter"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Michael Schumacher",
+     "aliases": [
+      "Schumacher"
+     ],
+     "rarity": 46
+    },
+    {
+     "name": "Ayrton Senna",
+     "aliases": [
+      "Senna"
+     ],
+     "rarity": 13
+    },
+    {
+     "name": "Jackie Stewart",
+     "aliases": [
+      "Stewart"
+     ],
+     "rarity": 4
+    },
+    {
+     "name": "Max Verstappen",
+     "aliases": [
+      "Verstappen"
+     ],
+     "rarity": 76
+    },
+    {
+     "name": "Sebastian Vettel",
+     "aliases": [
+      "Vettel"
+     ],
+     "rarity": 58
+    },
+    {
+     "name": "Jacques Villeneuve",
+     "aliases": [
+      "Villeneuve"
+     ],
+     "rarity": 13
+    },
+    {
+     "name": "Mark Webber",
+     "aliases": [
+      "Webber"
+     ],
+     "rarity": 18
     }
    ]
   }
  ],
  "nameten": {
-  "id": "circuit_hungaroring",
-  "q": "Name a driver who has won a Formula 1 Grand Prix at Hungaroring.",
+  "id": "streak_w_5",
+  "q": "Name a driver who won a Grand Prix in at least 5 consecutive Formula 1 seasons.",
   "need": 10,
   "answers": [
    {
-    "name": "Nelson Piquet",
+    "name": "Jim Clark",
     "aliases": [
-     "Piquet"
+     "Clark"
     ],
-    "rarity": 10
+    "rarity": 3
    },
    {
-    "name": "Ayrton Senna",
+    "name": "David Coulthard",
     "aliases": [
-     "Senna"
+     "Coulthard"
     ],
-    "rarity": 13
+    "rarity": 17
    },
    {
-    "name": "Nigel Mansell",
+    "name": "Juan Fangio",
     "aliases": [
-     "Mansell"
+     "Fangio"
     ],
-    "rarity": 11
-   },
-   {
-    "name": "Thierry Boutsen",
-    "aliases": [
-     "Boutsen"
-    ],
-    "rarity": 0
-   },
-   {
-    "name": "Damon Hill",
-    "aliases": [
-     "Hill"
-    ],
-    "rarity": 11
-   },
-   {
-    "name": "Michael Schumacher",
-    "aliases": [
-     "Schumacher"
-    ],
-    "rarity": 46
-   },
-   {
-    "name": "Jacques Villeneuve",
-    "aliases": [
-     "Villeneuve"
-    ],
-    "rarity": 13
-   },
-   {
-    "name": "Mika Häkkinen",
-    "aliases": [
-     "Häkkinen"
-    ],
-    "rarity": 14
-   },
-   {
-    "name": "Rubens Barrichello",
-    "aliases": [
-     "Barrichello"
-    ],
-    "rarity": 21
-   },
-   {
-    "name": "Fernando Alonso",
-    "aliases": [
-     "Alonso"
-    ],
-    "rarity": 61
-   },
-   {
-    "name": "Kimi Räikkönen",
-    "aliases": [
-     "Räikkönen"
-    ],
-    "rarity": 42
-   },
-   {
-    "name": "Jenson Button",
-    "aliases": [
-     "Button"
-    ],
-    "rarity": 28
+    "rarity": 4
    },
    {
     "name": "Lewis Hamilton",
@@ -1530,39 +1198,74 @@
     "rarity": 95
    },
    {
-    "name": "Heikki Kovalainen",
+    "name": "Mika Häkkinen",
     "aliases": [
-     "Kovalainen"
+     "Häkkinen"
     ],
-    "rarity": 9
+    "rarity": 14
    },
    {
-    "name": "Mark Webber",
+    "name": "Jacky Ickx",
     "aliases": [
-     "Webber"
+     "Ickx"
     ],
-    "rarity": 18
+    "rarity": 3
    },
    {
-    "name": "Daniel Ricciardo",
+    "name": "Niki Lauda",
     "aliases": [
-     "Ricciardo"
+     "Lauda"
     ],
-    "rarity": 29
+    "rarity": 8
    },
    {
-    "name": "Sebastian Vettel",
+    "name": "Stirling Moss",
     "aliases": [
-     "Vettel"
+     "Moss"
     ],
-    "rarity": 58
+    "rarity": 0
    },
    {
-    "name": "Esteban Ocon",
+    "name": "Nelson Piquet",
     "aliases": [
-     "Ocon"
+     "Piquet"
     ],
-    "rarity": 21
+    "rarity": 10
+   },
+   {
+    "name": "Alain Prost",
+    "aliases": [
+     "Prost"
+    ],
+    "rarity": 15
+   },
+   {
+    "name": "Nico Rosberg",
+    "aliases": [
+     "Rosberg"
+    ],
+    "rarity": 28
+   },
+   {
+    "name": "Michael Schumacher",
+    "aliases": [
+     "Schumacher"
+    ],
+    "rarity": 46
+   },
+   {
+    "name": "Ayrton Senna",
+    "aliases": [
+     "Senna"
+    ],
+    "rarity": 13
+   },
+   {
+    "name": "Jackie Stewart",
+    "aliases": [
+     "Stewart"
+    ],
+    "rarity": 4
    },
    {
     "name": "Max Verstappen",
@@ -1572,56 +1275,49 @@
     "rarity": 76
    },
    {
-    "name": "Oscar Piastri",
+    "name": "Sebastian Vettel",
     "aliases": [
-     "Piastri"
+     "Vettel"
     ],
-    "rarity": 26
-   },
-   {
-    "name": "Lando Norris",
-    "aliases": [
-     "Norris"
-    ],
-    "rarity": 39
+    "rarity": 58
    }
   ]
  },
  "higher": [
   {
    "q": "Who has more career podium finishes?",
-   "a": "Jody Scheckter",
-   "b": "Felipe Massa",
+   "a": "Graham Hill",
+   "b": "Carlos Reutemann",
    "winner": "b",
-   "detail": "Scheckter 33 – Massa 41 (podiums)."
-  },
-  {
-   "q": "Who has started more Grands Prix?",
-   "a": "Mika Häkkinen",
-   "b": "Alain Prost",
-   "winner": "b",
-   "detail": "Häkkinen 163 – Prost 202 (starts)."
-  },
-  {
-   "q": "Who has started more Grands Prix?",
-   "a": "Gerhard Berger",
-   "b": "Lando Norris",
-   "winner": "a",
-   "detail": "Berger 210 – Norris 175 (starts)."
-  },
-  {
-   "q": "Who has more career Grand Prix wins?",
-   "a": "Kimi Räikkönen",
-   "b": "Niki Lauda",
-   "winner": "b",
-   "detail": "Räikkönen 21 – Lauda 25 (wins)."
+   "detail": "Hill 36 – Reutemann 45 (podiums)."
   },
   {
    "q": "Which team has entered more Grands Prix?",
-   "a": "Ferrari",
-   "b": "McLaren",
+   "a": "Brabham",
+   "b": "Mercedes",
+   "winner": "b",
+   "detail": "Brabham 300 – Mercedes 364 (entries)."
+  },
+  {
+   "q": "Who has started more Grands Prix from pole position?",
+   "a": "Nigel Mansell",
+   "b": "Charles Leclerc",
    "winner": "a",
-   "detail": "Ferrari 1147 – McLaren 975 (entries)."
+   "detail": "Mansell 32 – Leclerc 27 (pole starts)."
+  },
+  {
+   "q": "Who has more career podium finishes?",
+   "a": "Gerhard Berger",
+   "b": "Felipe Massa",
+   "winner": "a",
+   "detail": "Berger 48 – Massa 41 (podiums)."
+  },
+  {
+   "q": "Which team has entered more Grands Prix?",
+   "a": "Benetton",
+   "b": "Brabham",
+   "winner": "b",
+   "detail": "Benetton 260 – Brabham 300 (entries)."
   }
  ]
 }
